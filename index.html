@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroFuturo Sustentável</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <img src="img/logo.png" alt="Logo AgroFuturo" class="logo">
+        <h1>AgroFuturo Sustentável 🌱</h1>
+        <p>Pequenas ações no campo, grandes impactos no planeta</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#dicas">Dicas</a></li>
+            <li><a href="#quiz">Quiz</a></li>
+            <li><a href="#calculadora">Calculadora</a></li>
+            <li><a href="#mural">Mural Verde</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="dicas">
+            <h2>Dica Sustentável do Dia</h2>
+            <button onclick="mostrarDica()">Clique para ver a dica 🌿</button>
+            <p id="dica"></p>
+        </section>
+
+        <section id="quiz">
+            <h2>Quiz Agro Sustentável</h2>
+            <p>Qual prática ajuda a preservar o solo?</p>
+            <button onclick="responderQuiz('A')">A) Queimadas</button>
+            <button onclick="responderQuiz('B')">B) Rotação de culturas</button>
+            <button onclick="responderQuiz('C')">C) Desmatamento</button>
+            <p id="resposta-quiz"></p>
+        </section>
+
+        <section id="calculadora">
+            <h2>Calculadora de Sustentabilidade</h2>
+            <label><input type="checkbox" id="compostagem"> Utiliza compostagem</label><br>
+            <label><input type="checkbox" id="agua"> Faz captação de água da chuva</label><br>
+            <label><input type="checkbox" id="solar"> Usa energia solar</label><br>
+            <label><input type="checkbox" id="rotacao"> Realiza rotação de culturas</label><br>
+            <button onclick="calcularImpacto()">Calcular impacto 🌱</button>
+            <p id="resultado"></p>
+        </section>
+
+        <section id="mural">
+            <h2>Mural Verde</h2>
+            <input type="text" id="compromisso" placeholder="Digite seu compromisso verde">
+            <button onclick="adicionarCompromisso()">Adicionar</button>
+            <ul id="lista"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AgroFuturo Sustentável | #agrinho</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
